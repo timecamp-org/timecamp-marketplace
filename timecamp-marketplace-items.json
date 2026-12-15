@@ -828,16 +828,17 @@
     },
     {
         "id": "timesheet-lock",
-        "name": "Timesheet Lock",
+        "name": "Timesheet locks",
         "author": "TimeCamp SA",
         "price": "Free",
-        "description": "Bulk lock or delete timesheet locks for Cloud and Enterprise TimeCamp accounts.",
+        "description": "Timesheet locks is a TimeCamp add-on that stops changes to time entries of past periods. Choose a group, the last day to lock and the grace days, and see in plain words which entries lock and when. Rules can lock each month or week automatically, and the activity log shows who changed what.",
         "release_date": "2025-12-19",
+        "update_date": "2026-11-26",
         "icon_url": "lucide:lock",
         "categories": [
             "tool"
         ],
-        "url": "https://lock-timesheet.timecamp.io"
+        "url": "mailto:feature-request+timesheet-locks@timecamp.com?subject=%5Bmarketplace%5D%20Timesheet%20locks"
     },
     {
         "id": "mobile-app-ios",
